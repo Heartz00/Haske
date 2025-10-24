@@ -1,9 +1,10 @@
 # **Haske - DICOM PACS Website** 🌍📊
 
-**Haske** is a powerful, cloud-based **DICOM PACS (Picture Archiving and Communication System)** website hosted on **AWS**, designed to enable the **storage**, **transfer**, and **management** of medical images for healthcare centers across Africa. With a focus on accessibility, security, and scalability, Haske provides a streamlined solution for handling medical imaging data in a diverse range of healthcare facilities.
+**Haske** is a powerful, cloud-based **DICOM PACS (Picture Archiving and Communication System)** website hosted on **Local server and Cloudflare**, designed to enable the **storage**, **transfer**, and **management** of medical images for healthcare centers across Africa. With a focus on accessibility, security, and scalability, Haske provides a streamlined solution for handling medical imaging data in a diverse range of healthcare facilities.
 
 ---
-![Uploading image.png…]()
+![Screenshot](screenshot.png)
+
 
 
 ## **Key Features**
@@ -14,7 +15,7 @@
 - 🩺 **PACS Management**: Provides tools for organizing and retrieving patient data and imaging records.  
 - 🔒 **User Authentication**: Implements secure user authentication, ensuring authorized access only.  
 - 🏥 **Multi-Center Support**: Designed to support multiple healthcare centers across Africa.  
-- ☁️ **Cloud-Based Hosting**: Hosted on **AWS** for scalability, reliability, and accessibility.
+- ☁️ **Cloud-Based Hosting**: Hosted on **Local server and Cloudflare** for scalability, reliability, and accessibility.
 
 ---
 
@@ -39,7 +40,7 @@ With Africa's diverse healthcare challenges, **Haske** aims to provide a **centr
    Supports multiple facilities, allowing them to share and manage patient imaging data through a unified platform.  
 
 4. **Cloud Hosting**:  
-   Built on AWS to ensure fast, secure, and reliable access to the system.
+   Built on a Local server and Cloudflare to ensure fast, secure, and reliable access to the system.
 
 ---
 
@@ -48,8 +49,8 @@ HAske is built using modern and scalable technologies:
 
 - **Frontend**: React.js. vue.js 
 - **Backend**: Node.js
-- **Database**: AWS S3 bucket
-- **Cloud Hosting**: AWS (Amazon Web Services) , firebase
+- **Database**: Supabase
+- **Cloud Hosting**: Local server and Cloudflare, firebase
 - **Medical Imaging**: DICOM standards and PACS framework  
 
 ---
@@ -63,12 +64,18 @@ HAske is built using modern and scalable technologies:
 
 ---
 
-## **Contributing**
-We welcome contributions to improve **HAske**! Please follow these steps:  
+
+We welcome contributions to improve **Haske**! Please follow these steps:  
 1. Fork the repository.  
 2. Create a feature branch: `git checkout -b feature-name`.  
 3. Commit your changes: `git commit -m "Add feature"`.  
 4. Push to the branch: `git push origin feature-name`.  
-5. Create a pull request.  
+5. Create a pull request.
+<!-- 
+## **Setting it up**
+HASKE SETUP ON THE LOCAL SERVER IN THE LAB - https://www.protocols.io/private/8DA4A5889D4111F09DDD0A58A9FEAC02
+Orthanc Expanded Storage Setup Using MergerFS - https://www.protocols.io/private/8DA4A5889D4111F09DDD0A58A9FEAC02
+-->
+
 
 ---
