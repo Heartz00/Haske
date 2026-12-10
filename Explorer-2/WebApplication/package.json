@@ -14,7 +14,7 @@
     "@tiptap/starter-kit": "^2.8.0",
     "@tiptap/vue-3": "^2.8.0",
     "@vuepic/vue-datepicker": "^8.3.1",
-    "axios": "^1.7.7",
+    "axios": "^1.20.0",
     "body-parser": "^1.20.3",
     "bootstrap": "5.3.3",
     "bootstrap-icons": "^1.11.3",
